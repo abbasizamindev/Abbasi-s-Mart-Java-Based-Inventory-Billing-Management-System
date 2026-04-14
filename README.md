@@ -1,0 +1,2 @@
+# Abbasi-s-Mart-Java-Based-Inventory-Billing-Management-System
+Abbasi’s Mart is a Java-based console application that manages retail operations such as customer registration, supplier management, product inventory, purchasing, invoicing, returns, and ledger tracking through a structured menu-driven system. It demonstrates core object-oriented programming concepts and real-world business workflow simulation.
